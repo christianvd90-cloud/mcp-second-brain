@@ -1,0 +1,27 @@
+# Credenciales - NUNCA versionar
+.env
+*.env
+*_key*
+*_credentials*
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Second Brain real (si alguna vez clonas esto dentro de tu ~/second-brain)
+second-brain/
+!examples/second-brain-example/
+
+# Índices y caches
+.second-brain/index/
+*.pkl
+__pycache__/
+*.pyc
+
+# Reportes de auditoría generados (contienen contexto real)
+decisions/gemini-audit-latest.md
+gemini-audit-*.md
+
+# OS
+.DS_Store
